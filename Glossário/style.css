@@ -1,0 +1,56 @@
+body{    
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0 auto;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;   
+    background-image: url(https://media.istockphoto.com/id/1496357900/pt/vetorial/python-binary-code-python-language-software-coding.jpg?s=612x612&w=0&k=20&c=bumV_SD1moLXUVElK47LHk7xot1cc0Yf0KBoGUVRjBg=); 
+}
+
+h1{
+    color: rgb(77, 2, 2);
+    text-align: center;
+    font-size: 40px;    
+}
+
+p{
+    line-height: 1,5;
+    text-align: center;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+}
+
+hr{
+    background-color: brown;
+    height: 3px; 
+}
+
+dl{
+    text-align: center;
+    color: rgb(1, 26, 8);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+}
+
+h2{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 35px;
+}
+
+dt{
+    color: brown;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 20px;
+}
+
+dd{
+    color: blue;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+
